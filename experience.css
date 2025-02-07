@@ -15,17 +15,28 @@ main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 2em;
-    width: 75%;
+    width: 70%;
     height: 75%;
     margin: 2vh 0;
-    padding: 1em;
+    padding: 3em;
     border-radius: 10px;
     box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
 }
 
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2emem;
+    width: 100%;
+}
+
 p {
-    text-align: center;
+    width: 100%;
+    text-align: justify;
+    min-height: 3em;
+    line-height: 1.5;
 }
 
 button {
@@ -35,6 +46,7 @@ button {
     background-color: #fff;
     box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
     padding: 10px;
+    transition: 0.2s ease-in-out;
 }
 
 button:hover {
