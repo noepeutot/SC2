@@ -1,0 +1,130 @@
+[
+  {
+    "texte": "Adrien marchait à travers la forêt, son sac à dos serré contre lui. La brume enveloppait les troncs comme une caresse spectrale, et chaque pas résonnait sur l’humus humide. Il s’était aventuré loin du sentier, poussé par une sensation inexplicable, une attraction invisible. \nSoudain, il aperçut une porte. Haute, de bois sombre, elle se dressait seule au milieu des arbres. Aucune structure ne la soutenait, et pourtant, elle semblait attendre. Son battant était gravé de symboles étranges, et une lueur bleutée en émanait. \nAdrien s’en approcha, son cœur battant à tout rompre. Qui aurait bien pu construire une porte ici, au beau milieu de nulle part ? \nIl posa la main sur la poignée glacée. Au contact, une onde parcourut son bras, et la brume s’intensifia. Sans comprendre pourquoi, il savait qu’il ne devait pas ouvrir. Mais l’appel était trop fort. \nIl tira doucement. \nUn souffle s’échappa, un air glacé venu d’un autre monde. De l’autre côté, une plaine s’étendait sous un ciel nocturne, illuminé par deux lunes. Un silence pesant régnait, interrompu seulement par le bruit d’un pas. \nUne silhouette approchait. \nAdrien recula, mais la porte se referma brutalement derrière lui. Il n’était plus dans sa forêt. Il était ailleurs. Et il n’y avait plus de retour possible.",
+    "questions": [
+      {
+        "question": "Que découvre Adrien au milieu de la forêt ?",
+        "reponses": [
+          {
+            "reponse": "Une cabane abandonnée",
+            "correct": false
+          },
+          {
+            "reponse": "Une porte mystérieuse",
+            "correct": true
+          },
+          {
+            "reponse": "Une statue de pierre",
+            "correct": false
+          },
+          {
+            "reponse": "Un puit sans fond",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Quelle sensation ressent-il en touchant la porte ?",
+        "reponses": [
+          {
+            "reponse": "Une chaleur intense",
+            "correct": false
+          },
+          {
+            "reponse": "Une onde glacée",
+            "correct": true
+          },
+          {
+            "reponse": "Une vision de son avenir",
+            "correct": false
+          },
+          {
+            "reponse": "Une violente douleur",
+            "correct": false
+          } 
+        ]
+      },
+      {
+        "question": "Qu’aperçoit-il après avoir ouvert la porte ?",
+        "reponses": [
+          {
+            "reponse": "Une forêt sombre",
+            "correct": false
+          },
+          {
+            "reponse": "Une ville abandonnée",
+            "correct": false
+          },
+          {
+            "reponse": "Une plaine",
+            "correct": true
+          },
+          {
+            "reponse": "Un gouffre",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Combien de lune éclaire la plaine de l’autre côté de la porte ?",
+        "reponses": [
+          {
+            "reponse": "0",
+            "correct": false
+          },
+          {
+            "reponse": "1",
+            "correct": false
+          },
+          {
+            "reponse": "2",
+            "correct": true
+          },
+          {
+            "reponse": "4",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "",
+        "reponses": [
+          {
+            "reponse": "",
+            "correct": false
+          },
+          {
+            "reponse": "",
+            "correct": false
+          },
+          {
+            "reponse": "",
+            "correct": true
+          },
+          {
+            "reponse": "",
+            "correct": false
+          }
+        ]
+      }
+    ]
+        
+  },
+  {
+    "texte": "Louise regardait l’océan s’étendre à perte de vue. Elle s’était assise sur le banc de pierre, celui où elle venait chaque dimanche avec Pierre, son mari disparu il y avait cinq ans. \nLe vent salé caressait sa peau ridée. À côté d’elle, une lettre pliée reposait, maintenue par un galet. Elle l’avait écrite la veille, après une longue réflexion. \nSon fils unique, Mathieu, lui avait proposé de vivre avec lui à Paris. Mais Louise savait qu’elle ne quitterait jamais ce village. Pas après tout ce qu’elle y avait vécu. Elle aimait l’odeur du sel, le cri des mouettes, le bruit des vagues. Elle appartenait à cet endroit. \nElle relut la lettre une dernière fois :\n\"Mon cher Mathieu,\nJe suis fière de toi et de la vie que tu t’es construite. Mais mon cœur est ici, et c’est ici que je veux rester. Ne sois pas triste. J’ai eu une belle vie, et chaque jour que je passe face à la mer est un cadeau. Prends soin de toi. Je t’aime.\nMaman.\"\nLe soleil commençait à descendre sur l’horizon. Louise sourit. Elle savait que c’était son dernier voyage, et elle l’acceptait.",
+    "questions": [
+      {
+        "question": "Dans quelle ville",
+        "reponses": [
+
+        ]
+      }
+    ]
+  },
+  {
+    "texte" : "\nIl descendit de voiture, s’abritant sous sa veste pour éviter l’averse. En poussant la porte, une clochette tinta faiblement.\nL’intérieur était étrangement chaleureux. Un feu crépitait dans une cheminée de pierre, projetant des ombres dans la pièce. Un vieil homme se tenait derrière le comptoir, essuyant un verre.\n— Vous cherchez un toit pour la nuit ? demanda-t-il d’une voix rocailleuse.\nThomas hocha la tête.\n— Juste pour quelques heures.\nL’homme acquiesça et lui tendit une clé.\n— Chambre 7, au fond du couloir.\nThomas gravit les escaliers en bois, qui craquèrent sous son poids. Il ouvrit la porte et découvrit une petite chambre simple, mais propre. L’orage grondait dehors.\nAlors qu’il refermait la porte, son regard tomba sur un tableau accroché au mur.\nUn frisson le traversa.\nC’était une photo en noir et blanc, montrant un groupe de voyageurs attablés dans le hall… et parmi eux, il se reconnut.\nExactement comme il était aujourd’hui. Même veste, même expression.\nUn bruit sourd résonna dans le couloir.\nQuelqu’un venait.\nEt il savait déjà que ce n’était pas un autre client.",
+    "questions": {
+
+    }
+  }
+]
