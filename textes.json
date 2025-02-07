@@ -87,22 +87,22 @@
         ]
       },
       {
-        "question": "",
+        "question": "Quel accessoire a Adrien avec lui ?",
         "reponses": [
           {
-            "reponse": "",
+            "reponse": "Un chapeau",
             "correct": false
           },
           {
-            "reponse": "",
-            "correct": false
-          },
-          {
-            "reponse": "",
+            "reponse": "Un sac a dos",
             "correct": true
           },
           {
-            "reponse": "",
+            "reponse": "Une lanterne",
+            "correct": false
+          },
+          {
+            "reponse": "Un bâton de marche",
             "correct": false
           }
         ]
@@ -114,17 +114,236 @@
     "texte": "Louise regardait l’océan s’étendre à perte de vue. Elle s’était assise sur le banc de pierre, celui où elle venait chaque dimanche avec Pierre, son mari disparu il y avait cinq ans. \nLe vent salé caressait sa peau ridée. À côté d’elle, une lettre pliée reposait, maintenue par un galet. Elle l’avait écrite la veille, après une longue réflexion. \nSon fils unique, Mathieu, lui avait proposé de vivre avec lui à Paris. Mais Louise savait qu’elle ne quitterait jamais ce village. Pas après tout ce qu’elle y avait vécu. Elle aimait l’odeur du sel, le cri des mouettes, le bruit des vagues. Elle appartenait à cet endroit. \nElle relut la lettre une dernière fois :\n\"Mon cher Mathieu,\nJe suis fière de toi et de la vie que tu t’es construite. Mais mon cœur est ici, et c’est ici que je veux rester. Ne sois pas triste. J’ai eu une belle vie, et chaque jour que je passe face à la mer est un cadeau. Prends soin de toi. Je t’aime.\nMaman.\"\nLe soleil commençait à descendre sur l’horizon. Louise sourit. Elle savait que c’était son dernier voyage, et elle l’acceptait.",
     "questions": [
       {
-        "question": "Dans quelle ville",
+        "question": "Dans quelle ville Matthieu propose-t-il à Louise de vivre ?",
         "reponses": [
-
+          {
+            "reponse": "Paris",
+            "correct": true
+          },
+          {
+            "reponse": "Londres",
+            "correct": false
+          },
+          {
+            "reponse": "Toulouse",
+            "correct": false
+          },
+          {
+            "reponse": "Lille",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Depuis quand le mari de Louise a-t-il disparu ?",
+        "reponses": [
+          {
+            "reponse": "10 ans",
+            "correct": false
+          },
+          {
+            "reponse": "4 ans",
+            "correct": false
+          },
+          {
+            "reponse": "2 ans",
+            "correct": false
+          },
+          {
+            "reponse": "5 ans",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "question": "Que contient la lettre qu’elle a écrite ?",
+        "reponses": [
+          {
+            "reponse": "Une liste de souvenirs qu’elle veut conserver",
+            "correct": false
+          },
+          {
+            "reponse": "Un poème qu’elle a écrit dans sa jeunesse",
+            "correct": false
+          },
+          {
+            "reponse": "Un message d'adieu à son fils",
+            "correct": true
+          },
+          {
+            "reponse": "Un testament",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "De quelle matière est fait le banc sur lequel Louise est assise ?",
+        "reponses": [
+          {
+            "reponse": "En bois",
+            "correct": false
+          },
+          {
+            "reponse": "En marbre",
+            "correct": false
+          },
+          {
+            "reponse": "En pierre",
+            "correct": true
+          },
+          {
+            "reponse": "En métal",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Quel jour de semaine Louise venait s'assoir sur le banc avec son mari ?",
+        "reponses": [
+          {
+            "reponse": "Lundi",
+            "correct": false
+          },
+          {
+            "reponse": "Mardi",
+            "correct": false
+          },
+          {
+            "reponse": "Mercredi",
+            "correct": false
+          },
+          {
+            "reponse": "Jeudi",
+            "correct": false
+          },
+          {
+            "reponse": "Vendredi",
+            "correct": false
+          },
+          {
+            "reponse": "Samedi",
+            "correct": false
+          },
+          {
+            "reponse": "Dimanche",
+            "correct": true
+          }
         ]
       }
     ]
   },
   {
-    "texte" : "\nIl descendit de voiture, s’abritant sous sa veste pour éviter l’averse. En poussant la porte, une clochette tinta faiblement.\nL’intérieur était étrangement chaleureux. Un feu crépitait dans une cheminée de pierre, projetant des ombres dans la pièce. Un vieil homme se tenait derrière le comptoir, essuyant un verre.\n— Vous cherchez un toit pour la nuit ? demanda-t-il d’une voix rocailleuse.\nThomas hocha la tête.\n— Juste pour quelques heures.\nL’homme acquiesça et lui tendit une clé.\n— Chambre 7, au fond du couloir.\nThomas gravit les escaliers en bois, qui craquèrent sous son poids. Il ouvrit la porte et découvrit une petite chambre simple, mais propre. L’orage grondait dehors.\nAlors qu’il refermait la porte, son regard tomba sur un tableau accroché au mur.\nUn frisson le traversa.\nC’était une photo en noir et blanc, montrant un groupe de voyageurs attablés dans le hall… et parmi eux, il se reconnut.\nExactement comme il était aujourd’hui. Même veste, même expression.\nUn bruit sourd résonna dans le couloir.\nQuelqu’un venait.\nEt il savait déjà que ce n’était pas un autre client.",
-    "questions": {
-
-    }
+    "texte" : "Il descendit de voiture, s’abritant sous sa veste pour éviter l’averse. En poussant la porte, une clochette tinta faiblement.\nL’intérieur était étrangement chaleureux. Un feu crépitait dans une cheminée de pierre, projetant des ombres dans la pièce. Un vieil homme se tenait derrière le comptoir, essuyant un verre.\n— Vous cherchez un toit pour la nuit ? demanda-t-il d’une voix rocailleuse.\nThomas hocha la tête.\n— Juste pour quelques heures.\nL’homme acquiesça et lui tendit une clé.\n— Chambre 7, au fond du couloir.\nThomas gravit les escaliers en bois, qui craquèrent sous son poids. Il ouvrit la porte et découvrit une petite chambre simple, mais propre. L’orage grondait dehors.\nAlors qu’il refermait la porte, son regard tomba sur un tableau accroché au mur.\nUn frisson le traversa.\nC’était une photo en noir et blanc, montrant un groupe de voyageurs attablés dans le hall… et parmi eux, il se reconnut.\nExactement comme il était aujourd’hui. Même veste, même expression.\nUn bruit sourd résonna dans le couloir.\nQuelqu’un venait.\nEt il savait déjà que ce n’était pas un autre client.",
+    "questions": [
+      {
+        "question": "Pourquoi Thomas décide-t-il de s’arrêter au Refuge ?",
+        "reponses": [
+          {
+            "reponse": "Il veut se cacher de quelqu'un",
+            "correct": false
+          },
+          {
+            "reponse": "Son réservoir d’essence est presque vide",
+            "correct": true
+          },
+          {
+            "reponse": "Il connait cet endroit",
+            "correct": false
+          },
+          {
+            "reponse": "Il cherche un endroit pour dîner",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Que fait le vieil homme à son arrivée ?",
+        "reponses": [
+          {
+            "reponse": "Il lui demande de partir immédiatement",
+            "correct": false
+          },
+          {
+            "reponse": "Il lui offre un repas chaud",
+            "correct": false
+          },
+          {
+            "reponse": "Il lui tend une clé pour une chambre",
+            "correct": true
+          },
+          {
+            "reponse": "Il lui pose des questions sur son passé",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Quelle numéro de chambre est distribué à Thomas ?",
+        "reponses": [
+          {
+            "reponse": "1",
+            "correct": false
+          },
+          {
+            "reponse": "2",
+            "correct": false
+          },
+          {
+            "reponse": "4",
+            "correct": false
+          },
+          {
+            "reponse": "7",
+            "correct": true
+          },
+          {
+            "reponse": "9",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Quel détail étrange intrigue Thomas dans sa chambre ?",
+        "reponses": [
+          {
+            "reponse": "Un miroir qui ne reflète pas son image",
+            "correct": false
+          },
+          {
+            "reponse": "Une ombre qui bouge seule",
+            "correct": false
+          },
+          {
+            "reponse": "Une horloge arrêtée à minuit",
+            "correct": false
+          },
+          {
+            "reponse": "Une photo où il se reconnaît",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "question": "Que se passe-t-il à la fin du texte ?",
+        "reponses": [
+          {
+            "reponse": "Thomas entend un bruit dans le couloir",
+            "correct": true
+          },
+          {
+            "response": "Le vieil homme lui explique tout",
+            "correct": false
+          },
+          {
+            "reponse": "Il quitte précipitamment l’hôtel",
+            "correct": false
+          },
+          {
+            "reponse": "Il s’endort et oublie tout",
+            "correct": false
+          }
+        ]
+      }
+    ]
   }
 ]
