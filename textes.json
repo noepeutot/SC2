@@ -1,6 +1,19 @@
 [
   {
-    "texte": "Adrien marchait à travers la forêt, son sac à dos serré contre lui. La brume enveloppait les troncs comme une caresse spectrale, et chaque pas résonnait sur l’humus humide. Il s’était aventuré loin du sentier, poussé par une sensation inexplicable, une attraction invisible. \nSoudain, il aperçut une porte. Haute, de bois sombre, elle se dressait seule au milieu des arbres. Aucune structure ne la soutenait, et pourtant, elle semblait attendre. Son battant était gravé de symboles étranges, et une lueur bleutée en émanait. \nAdrien s’en approcha, son cœur battant à tout rompre. Qui aurait bien pu construire une porte ici, au beau milieu de nulle part ? \nIl posa la main sur la poignée glacée. Au contact, une onde parcourut son bras, et la brume s’intensifia. Sans comprendre pourquoi, il savait qu’il ne devait pas ouvrir. Mais l’appel était trop fort. \nIl tira doucement. \nUn souffle s’échappa, un air glacé venu d’un autre monde. De l’autre côté, une plaine s’étendait sous un ciel nocturne, illuminé par deux lunes. Un silence pesant régnait, interrompu seulement par le bruit d’un pas. \nUne silhouette approchait. \nAdrien recula, mais la porte se referma brutalement derrière lui. Il n’était plus dans sa forêt. Il était ailleurs. Et il n’y avait plus de retour possible.",
+    "texte": [
+      {
+        "page": 1,
+        "text": "Adrien marchait à travers la forêt, son sac à dos serré contre lui. La brume enveloppait les troncs comme une caresse spectrale, et chaque pas résonnait sur l'humus humide. Il s'était aventuré loin du sentier, poussé par une sensation inexplicable, une attraction invisible.\n\nSoudain, il aperçut une porte. Haute, de bois sombre, elle se dressait seule au milieu des arbres. Aucune structure ne la soutenait, et pourtant, elle semblait attendre. Son battant était gravé de symboles étranges, et une lueur bleutée en émanait."
+      },
+      {
+        "page": 2,
+        "text": "Adrien s'en approcha, son cœur battant à tout rompre. Qui aurait bien pu construire une porte ici, au beau milieu de nulle part ?\n\nIl posa la main sur la poignée glacée. Au contact, une onde parcourut son bras, et la brume s'intensifia. Sans comprendre pourquoi, il savait qu'il ne devait pas ouvrir. Mais l'appel était trop fort.\n\nIl tira doucement.\nUn souffle s'échappa, un air glacé venu d'un autre monde. De l'autre côté, une plaine s'étendait sous un ciel nocturne, illuminé par deux lunes. Un silence pesant régnait, interrompu seulement par le bruit d'un pas."
+      },
+      {
+        "page": 3,
+        "text": "Une silhouette approchait.\nAdrien recula, mais la porte se referma brutalement derrière lui. Il n'était plus dans sa forêt. Il était ailleurs. Et il n'y avait plus de retour possible."
+      }
+    ],
     "questions": [
       {
         "question": "Que découvre Adrien au milieu de la forêt ?",
@@ -45,7 +58,7 @@
         ]
       },
       {
-        "question": "Qu’aperçoit-il après avoir ouvert la porte ?",
+        "question": "Qu'aperçoit-il après avoir ouvert la porte ?",
         "reponses": [
           {
             "reponse": "Une forêt sombre",
@@ -66,7 +79,7 @@
         ]
       },
       {
-        "question": "Combien de lune éclaire la plaine de l’autre côté de la porte ?",
+        "question": "Combien de lune éclaire la plaine de l'autre côté de la porte ?",
         "reponses": [
           {
             "reponse": "0",
@@ -111,7 +124,20 @@
         
   },
   {
-    "texte": "Louise regardait l’océan s’étendre à perte de vue. Elle s’était assise sur le banc de pierre, celui où elle venait chaque dimanche avec Pierre, son mari disparu il y avait cinq ans. \nLe vent salé caressait sa peau ridée. À côté d’elle, une lettre pliée reposait, maintenue par un galet. Elle l’avait écrite la veille, après une longue réflexion. \nSon fils unique, Mathieu, lui avait proposé de vivre avec lui à Paris. Mais Louise savait qu’elle ne quitterait jamais ce village. Pas après tout ce qu’elle y avait vécu. Elle aimait l’odeur du sel, le cri des mouettes, le bruit des vagues. Elle appartenait à cet endroit. \nElle relut la lettre une dernière fois :\n\"Mon cher Mathieu,\nJe suis fière de toi et de la vie que tu t’es construite. Mais mon cœur est ici, et c’est ici que je veux rester. Ne sois pas triste. J’ai eu une belle vie, et chaque jour que je passe face à la mer est un cadeau. Prends soin de toi. Je t’aime.\nMaman.\"\nLe soleil commençait à descendre sur l’horizon. Louise sourit. Elle savait que c’était son dernier voyage, et elle l’acceptait.",
+    "texte": [
+      {
+        "page": 1,
+        "text": "Louise regardait l'océan s'étendre à perte de vue. Elle s'était assise sur le banc de pierre, celui où elle venait chaque dimanche avec Pierre, son mari disparu il y avait cinq ans.\n\nLe vent salé caressait sa peau ridée. À côté d'elle, une lettre pliée reposait, maintenue par un galet. Elle l'avait écrite la veille, après une longue réflexion."
+      },
+      {
+        "page": 2,
+        "text": "Son fils unique, Mathieu, lui avait proposé de vivre avec lui à Paris. Mais Louise savait qu'elle ne quitterait jamais ce village. Pas après tout ce qu'elle y avait vécu. Elle aimait l'odeur du sel, le cri des mouettes, le bruit des vagues. Elle appartenait à cet endroit.\n\nElle relut la lettre une dernière fois."
+      },
+      {
+        "page": 3,
+        "text": "\"Mon cher Mathieu,\nJe suis fière de toi et de la vie que tu t'es construite. Mais mon cœur est ici, et c'est ici que je veux rester. Ne sois pas triste. J'ai eu une belle vie, et chaque jour que je passe face à la mer est un cadeau. Prends soin de toi. Je t'aime.\nMaman.\"\n\nLe soleil commençait à descendre sur l'horizon. Louise sourit. Elle savait que c'était son dernier voyage, et elle l'acceptait."
+      }
+    ],
     "questions": [
       {
         "question": "Dans quelle ville Matthieu propose-t-il à Louise de vivre ?",
@@ -156,14 +182,14 @@
         ]
       },
       {
-        "question": "Que contient la lettre qu’elle a écrite ?",
+        "question": "Que contient la lettre qu'elle a écrite ?",
         "reponses": [
           {
-            "reponse": "Une liste de souvenirs qu’elle veut conserver",
+            "reponse": "Une liste de souvenirs qu'elle veut conserver",
             "correct": false
           },
           {
-            "reponse": "Un poème qu’elle a écrit dans sa jeunesse",
+            "reponse": "Un poème qu'elle a écrit dans sa jeunesse",
             "correct": false
           },
           {
@@ -233,17 +259,30 @@
     ]
   },
   {
-    "texte" : "Il descendit de voiture, s’abritant sous sa veste pour éviter l’averse. En poussant la porte, une clochette tinta faiblement.\nL’intérieur était étrangement chaleureux. Un feu crépitait dans une cheminée de pierre, projetant des ombres dans la pièce. Un vieil homme se tenait derrière le comptoir, essuyant un verre.\n— Vous cherchez un toit pour la nuit ? demanda-t-il d’une voix rocailleuse.\nThomas hocha la tête.\n— Juste pour quelques heures.\nL’homme acquiesça et lui tendit une clé.\n— Chambre 7, au fond du couloir.\nThomas gravit les escaliers en bois, qui craquèrent sous son poids. Il ouvrit la porte et découvrit une petite chambre simple, mais propre. L’orage grondait dehors.\nAlors qu’il refermait la porte, son regard tomba sur un tableau accroché au mur.\nUn frisson le traversa.\nC’était une photo en noir et blanc, montrant un groupe de voyageurs attablés dans le hall… et parmi eux, il se reconnut.\nExactement comme il était aujourd’hui. Même veste, même expression.\nUn bruit sourd résonna dans le couloir.\nQuelqu’un venait.\nEt il savait déjà que ce n’était pas un autre client.",
+    "texte" : [
+      {
+        "page": 1,
+        "text": "Il descendit de voiture, s'abritant sous sa veste pour éviter l'averse. En poussant la porte, une clochette tinta faiblement.\n\nL'intérieur était étrangement chaleureux. Un feu crépitait dans une cheminée de pierre, projetant des ombres dans la pièce. Un vieil homme se tenait derrière le comptoir, essuyant un verre.\n\n— Vous cherchez un toit pour la nuit ? demanda-t-il d'une voix rocailleuse.\n\nThomas hocha la tête.\n\n— Juste pour quelques heures."
+      },
+      {
+        "page": 2,
+        "text": "L'homme acquiesça et lui tendit une clé.\n\n— Chambre 7, au fond du couloir.\n\nThomas gravit les escaliers en bois, qui craquèrent sous son poids. Il ouvrit la porte et découvrit une petite chambre simple, mais propre. L'orage grondait dehors.\n\nAlors qu'il refermait la porte, son regard tomba sur un tableau accroché au mur.\n\nUn frisson le traversa."
+      },
+      {
+        "page": 3,
+        "text": "C'était une photo en noir et blanc, montrant un groupe de voyageurs attablés dans le hall… et parmi eux, il se reconnut.\n\nExactement comme il était aujourd'hui. Même veste, même expression.\n\nUn bruit sourd résonna dans le couloir.\n\nQuelqu'un venait.\n\nEt il savait déjà que ce n'était pas un autre client."
+      }
+    ],
     "questions": [
       {
-        "question": "Pourquoi Thomas décide-t-il de s’arrêter au Refuge ?",
+        "question": "Pourquoi Thomas décide-t-il de s'arrêter au Refuge ?",
         "reponses": [
           {
             "reponse": "Il veut se cacher de quelqu'un",
             "correct": false
           },
           {
-            "reponse": "Son réservoir d’essence est presque vide",
+            "reponse": "Son réservoir d'essence est presque vide",
             "correct": true
           },
           {
@@ -331,15 +370,15 @@
             "correct": true
           },
           {
-            "response": "Le vieil homme lui explique tout",
+            "reponse": "Le vieil homme lui explique tout",
             "correct": false
           },
           {
-            "reponse": "Il quitte précipitamment l’hôtel",
+            "reponse": "Il quitte précipitamment l'hôtel",
             "correct": false
           },
           {
-            "reponse": "Il s’endort et oublie tout",
+            "reponse": "Il s'endort et oublie tout",
             "correct": false
           }
         ]
