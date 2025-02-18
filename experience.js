@@ -3,8 +3,14 @@ const instructionsText = document.getElementById('instructions-text');
 const text = document.getElementById('text');
 const textTitle = document.getElementById('text-title');
 const textContent = document.getElementById('text-content');
+const quiz = document.getElementById('quiz');
+const question = document.getElementById('question');
+const answers = document.getElementById('answers');
 const startButton = document.getElementById('start-button');
 const nextButton = document.getElementById('next-button');
+
+const NB_TEXTE = 3;
+
 let textesJSON = [];
 let currentText = 0;
 
@@ -15,6 +21,9 @@ document.addEventListener('DOMContentLoaded', async () => {
 
         text.style.display = 'none';
         startButton.style.display = 'none';
+
+        quiz.style.display = 'none';
+
         animeTexte(instructionsText);
     } catch (error) {
         console.error('Erreur lors du chargement des textes:', error);
