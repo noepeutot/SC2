@@ -12,10 +12,16 @@
     <main>
         <section id="instructions">
             <h1>Instructions</h1>
-            <section>
-                <p id="instructions-text">
-                    Il vous sera présenté une série de textes. Vous devez lire chaque texte attentivement et en entier. Les textes sont sur plusieurs pages. Si vous avez terminé de lire un texte, vous pouvez cliquer sur le bouton "Suivant" pour passer 
-                    au texte suivant. A la fin de votre lecture, vous aurez à répondre à un questionnaire.
+            <section id="instructions-text">
+                <p class="instructions-text-paragraph">
+                    Il vous sera présenté une série de textes. Vous devez lire chaque texte attentivement et en entier. Les textes sont sur plusieurs pages. 
+                    <br>
+                    A la fin de votre lecture, vous aurez à répondre à un questionnaire. Dès que vous avez fini de répondre au questionnaire, vous passez aux textes suivants.
+                </p>
+                <p class="instructions-text-paragraph">
+                    Assurez-vous d'effectuer l'expérience en plein écran.
+                </p>
+                <p class="instructions-text-paragraph">
                     Veuillez cliquer sur le bouton ci-dessous pour commencer l'expérience.
                 </p>
             </section>
@@ -26,7 +32,6 @@
             <p id="text-content"></p>
             <article id="pagination"></article>
             <article class="navigation-buttons">
-                <button id="prev-button">Précédent</button>
                 <button id="next-button">Suivant</button>
                 <button id="finish-button">Finir</button>
             </article>
@@ -36,7 +41,6 @@
             <form id="quiz-form">
             </form>
             <button id="submit-quiz">Soumettre</button>
-            <div id="results"></div>
         </section>
     </main>
 </body>

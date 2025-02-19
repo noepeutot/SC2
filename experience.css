@@ -26,8 +26,9 @@ section {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    gap: 2emem;
+    gap: 2em;
     width: 100%;
+    height: 100%;
 }
 
 p {
@@ -50,6 +51,11 @@ button:hover {
     transition: 0.2s ease-in-out;
 }
 
+.instructions-text-paragraph {
+    margin: 0;
+    text-align: center;
+}
+
 #text {
     display: flex;
     flex-direction: column;
@@ -60,9 +66,10 @@ button:hover {
     flex: 1;
     overflow-y: auto;
     padding: 1em 0;
-    margin: 1em 0;
+    margin: 1em auto;
     border-top: 1px solid #ddd;
     border-bottom: 1px solid #ddd;
+    width: 40em;
 }
 
 #finish-button {
@@ -88,24 +95,35 @@ button:hover {
     justify-content: center;
 }
 
-#prev-button {
-    display: none;
+#quiz-form {
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
 }
 
-#quiz-form fieldset {
-    border: 1px solid #ddd;
-    margin: 1em 0;
-    padding: 1em;
-    border-radius: 5px;
+.quiz-question {
+    margin: 0;
+    text-align: center;
 }
 
-#quiz-form legend {
-    font-weight: bold;
-    padding: 0 0.5em;
+#submit-quiz {
+    margin: 2em auto;
+    display: block;
+    width: fit-content;
 }
 
 .answer-option {
     margin: 0.5em 0;
+    text-align: left;
+    padding-left: 0;
+}
+
+#quiz-form div {
+    margin: 1em 0;
+    text-align: left;
 }
 
 #results {
