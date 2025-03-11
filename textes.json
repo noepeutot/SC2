@@ -402,7 +402,110 @@
     ],
     "questions": [
       {
-        
+        "question" : "Pourquoi Lucie revient-elle dans ce parc ?",
+        "reponses": [
+          {
+            "reponse": "Pour retrouver quelqu’un qu’elle a perdu de vue",
+            "correct": false
+          },
+          {
+            "reponse": "Pour se rappeler des souvenirs avec Arthur",
+            "correct": true
+          }, 
+          {
+            "reponse": "Parce qu’elle aime simplement s’y promener",
+            "correct": false
+          }, 
+          {
+            "reponse": "Parce qu’elle a rendez-vous avec un ami",
+            "correct" : false
+          }
+        ]
+      },
+      {
+        "question": "Qu'est-ce qui est gravé sur le banc ?",
+        "reponses": [
+          {
+            "reponse": "Lucie & Arthur",
+            "correct": false
+          },
+          {
+            "reponse": "Un coeur",
+            "correct": false
+          },
+          {
+            "reponse": "L & A",
+            "correct": true
+          },
+          {
+            "reponse": "1990",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Qui vient à la rencontre de Lucie ?",
+        "reponses": [
+          {
+            "reponse": "Un ami d'enfance",
+            "correct": false
+          },
+          {
+            "reponse": "Un vieil homme",
+            "correct": false
+          },
+          {
+            "reponse": "Un garçonnet",
+            "correct": true
+          },
+          {
+            "reponse": "Un chien",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Quel habit porte Lucie ?",
+        "reponses": [
+          {
+            "reponse": "Un manteau",
+            "correct": true
+          },
+          {
+            "reponse": "Une robe",
+            "correct": false
+          },
+          {
+            "reponse": "Un t-shirt",
+            "correct": false
+          },
+          {
+            "reponse": "Rien",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "question": "Que remarque le garçonnait à propos de Lucie ?",
+        "reponses": [
+          
+          {
+            "reponse": "Elle rit",
+            "correct": false
+          },
+          {
+            "reponse": "Elle chante",
+            "correct": false
+          },
+          {
+            "reponse": "Elle dort",
+            "correct": false
+          },
+          {
+            "reponse": "Elle pleure",
+            "correct": true
+          }
+        ]
       }
     ]
   }
