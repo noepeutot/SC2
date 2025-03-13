@@ -1,3 +1,8 @@
+@font-face {
+    font-family: 'Priestacy';
+    src: url('Priestacy.otf') format('opentype');
+}
+
 body {
     background-color: #f0f0f0;
     font-family: Arial, sans-serif;
@@ -11,8 +16,8 @@ body {
 }
 
 main {
-    height: calc(100% - 40%);
-    width: 70%;
+    height: calc(100% - 20%);
+    width: 85%;
     margin: 2vh 0;
     padding: 3em;
     display: flex;
@@ -34,7 +39,8 @@ section {
 p {
     width: 100%;
     text-align: justify;
-    line-height: 1.5;
+    line-height: 1.2;
+    margin-bottom: 0;
 }
 
 button {
@@ -51,7 +57,7 @@ button:hover {
     transition: 0.2s ease-in-out;
 }
 
-.instructions-text-paragraph {
+#instructions p {
     margin: 0;
     text-align: center;
 }
@@ -63,13 +69,19 @@ button:hover {
 }
 
 #text-content {
+    width: 40em;
     flex: 1;
     overflow-y: auto;
     padding: 1em 0;
-    margin: 0.5em auto;
+    margin: auto;
     border-top: 1px solid #ddd;
     border-bottom: 1px solid #ddd;
-    width: 40em;
+    font-family: 'Priestacy';
+    font-size: 1.4em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 #finish-button {

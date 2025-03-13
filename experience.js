@@ -3,7 +3,6 @@
  */
 const elements = {
     instructions: document.getElementById('instructions'),
-    instructionsText: document.getElementById('instructions-text'),
     text: document.getElementById('text'),
     textTitle: document.getElementById('text-title'),
     textContent: document.getElementById('text-content'),
@@ -19,12 +18,13 @@ const elements = {
 };
 
 const fonts = {
-    "sans-serif": "Arial, sans-serif",
-    "priestacy": "Priestacy, sans-serif",
+    "arial": "Arial, sans-serif",
+    "priestacy": "Priestacy",
 }
 
-const comboFonts = {
-
+const sizes = {
+    "small": "1.4em",
+    "large": "2em",
 }
 
 /**
@@ -34,9 +34,12 @@ let textesJSON = [];
 let currentText = 0;
 let currentPage = 0;
 let currentQuestion = 0;
-let userResults = {};
+let userResults = {
+    textes: {}
+};
 let startTime;
 let timerInterval;
+let fontSizeCombinations = [];
 
 /**
  * Chargement des textes et donner les instructions
@@ -44,16 +47,63 @@ let timerInterval;
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         textesJSON = await (await fetch('textes.json')).json();
+        const queryParams = new URLSearchParams(window.location.search);
+        userResults.age = queryParams.get('age');
+        userResults.genre = queryParams.get('genre');        
+        generateFontSizeCombinations();
     } catch (error) {
         console.error('Erreur:', error);
     }
 });
 
 /**
+ * Génère et mélange toutes les combinaisons possibles de polices et tailles
+ */
+const generateFontSizeCombinations = () => {
+    const fontKeys = Object.keys(fonts);
+    const sizeKeys = Object.keys(sizes);
+    
+    // Créer toutes les combinaisons possibles
+    for (const font of fontKeys) {
+        for (const size of sizeKeys) {
+            fontSizeCombinations.push({ font, size });
+        }
+    }
+    
+    // Mélanger les combinaisons
+    shuffleArray(fontSizeCombinations);
+    
+    console.log("Combinaisons générées:", fontSizeCombinations);
+};
+
+/**
+ * Mélange aléatoirement un tableau (algorithme de Fisher-Yates)
+ */
+const shuffleArray = (array) => {
+    for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+};
+
+/**
  * Affichage du texte
  */
 const displayText = () => {
     elements.textTitle.textContent = `Texte ${currentText + 1}`;
+    
+    // Appliquer la combinaison de police et taille pour ce texte
+    const combination = fontSizeCombinations[currentText % fontSizeCombinations.length];
+    elements.textContent.style.fontFamily = fonts[combination.font];
+    elements.textContent.style.fontSize = sizes[combination.size];
+    
+    // Enregistrer la combinaison utilisée dans les résultats
+    if (!userResults.textes[`texte${currentText + 1}`]) {
+        userResults.textes[`texte${currentText + 1}`] = { score: 0 };
+    }
+    userResults.textes[`texte${currentText + 1}`].font = combination.font;
+    userResults.textes[`texte${currentText + 1}`].size = combination.size;
+    
     elements.textContent.innerHTML = textesJSON[currentText].texte[currentPage].text
         .split('\n\n')
         .map(p => `<p>${p.replace(/\n/g, '<br>')}</p>`)
@@ -93,10 +143,10 @@ const nextText = () => {
  */
 const showQuiz = () => {
     const timeSpent = Date.now() - startTime;
-    if (!userResults[`texte${currentText + 1}`]) {
-        userResults[`texte${currentText + 1}`] = { score: 0 };
+    if (!userResults.textes[`texte${currentText + 1}`]) {
+        userResults.textes[`texte${currentText + 1}`] = { score: 0 };
     }
-    userResults[`texte${currentText + 1}`].temps = timeSpent;
+    userResults.textes[`texte${currentText + 1}`].temps = timeSpent;
 
     elements.text.style.display = 'none';
     elements.quiz.style.display = 'inline-block';
@@ -144,11 +194,11 @@ const handleSubmit = (e) => {
     /**
      * Gestion du score
      */
-    if (!userResults[`texte${currentText + 1}`]) {
-        userResults[`texte${currentText + 1}`] = { score: 0 };
+    if (!userResults.textes[`texte${currentText + 1}`]) {
+        userResults.textes[`texte${currentText + 1}`] = { score: 0 };
     }
     if (textesJSON[currentText].questions[currentQuestion].reponses[selected].correct) {
-        userResults[`texte${currentText + 1}`].score++;
+        userResults.textes[`texte${currentText + 1}`].score++;
     }
 
     /**
@@ -158,6 +208,12 @@ const handleSubmit = (e) => {
     if (currentQuestion < textesJSON[currentText].questions.length) {
         showQuestion();
     } else {
+        // Calculer le pourcentage du score à la fin du questionnaire
+        const totalQuestions = textesJSON[currentText].questions.length;
+        const score = userResults.textes[`texte${currentText + 1}`].score;
+        const scorePercentage = Math.round((score / totalQuestions) * 100);
+        userResults.textes[`texte${currentText + 1}`].score = scorePercentage;
+        
         if (currentText < textesJSON.length - 1) {
             currentText++;
             currentPage = 0;
@@ -230,6 +286,5 @@ elements.buttons.start.addEventListener('click', () => {
 elements.buttons.next.addEventListener('click', nextText);
 elements.buttons.submit.addEventListener('click', handleSubmit);
 elements.buttons.finish.addEventListener('click', () => {
-    console.log(userResults);
     finish(userResults);
 });
