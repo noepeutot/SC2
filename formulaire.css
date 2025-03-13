@@ -34,6 +34,7 @@ form input, form select {
     border: none;
     background-color: #fff;
     padding: 1vh 0;
+    text-align: center;
 }
 
 form button {

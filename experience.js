@@ -13,9 +13,19 @@ const elements = {
     buttons: {
         start: document.getElementById('start-button'),
         next: document.getElementById('next-button'),
-        submit: document.getElementById('submit-quiz')
+        submit: document.getElementById('submit-quiz'),
+        finish: document.getElementById('finish-button')
     }
 };
+
+const fonts = {
+    "sans-serif": "Arial, sans-serif",
+    "priestacy": "Priestacy, sans-serif",
+}
+
+const comboFonts = {
+
+}
 
 /**
  * Variables d'état
@@ -34,40 +44,10 @@ let timerInterval;
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         textesJSON = await (await fetch('textes.json')).json();
-        //animeTexte();
     } catch (error) {
         console.error('Erreur:', error);
     }
 });
-
-/**
- * Animation du texte d'instructions
- */
-const animeTexte = () => {
-    const texte = elements.instructionsText.innerHTML.trim();
-    elements.instructionsText.innerHTML = '';
-    
-    // Séparer le texte en segments en préservant les <br>
-    const segments = texte.split(/<br>/).map(segment => segment.trim());
-    
-    let totalDelay = 0;
-    segments.forEach((segment, segmentIndex) => {
-        [...segment].forEach((lettre, index) => {
-            setTimeout(() => {
-                if (index === 0 && segmentIndex > 0) {
-                    elements.instructionsText.innerHTML += '<br>';
-                }
-                elements.instructionsText.innerHTML += lettre;
-                
-                // Afficher le bouton après la dernière lettre du dernier segment
-                if (segmentIndex === segments.length - 1 && index === segment.length - 1) {
-                    elements.buttons.start.style.display = 'block';
-                }
-            }, totalDelay + (index * 10));
-        });
-        totalDelay += segment.length * 10;
-    });
-};
 
 /**
  * Affichage du texte
@@ -189,14 +169,54 @@ const handleSubmit = (e) => {
             displayText();
         } else {
             elements.buttons.submit.style.display = 'none';
-            console.log(userResults);
-            // Redirection finale
-            // window.location.href = "fin.html";
+            elements.buttons.finish.style.display = 'block';
         }
     }
-
-    console.log(userResults);
 };
+
+/**
+ * Fonction qui finit l'experience
+ * @param {Data} data
+ */
+const finish = (data) => {
+    // Attendre que la sauvegarde soit terminée avant la redirection
+    savedata(data).then(() => {
+        // Rediriger vers une page de fin
+        window.location.href = "end.html";
+    });
+}
+
+/**
+ * Fonction de sauvegarde des données
+ * @param data
+ */
+const savedata = (data) => {
+    return new Promise((resolve, reject) => {
+        // Creating a XHR object
+        let xhr = new XMLHttpRequest();
+        let url = "savedata.php";
+
+        // open a connection
+        xhr.open("POST", url, true);
+
+        // Set the request header
+        xhr.setRequestHeader("Content-Type", "application/json");
+
+        // Gérer la fin de la requête
+        xhr.onload = function() {
+            if (xhr.status >= 200 && xhr.status < 300) {
+                resolve();
+            } else {
+                reject(new Error(`Erreur HTTP: ${xhr.status}`));
+            }
+        };
+
+        xhr.onerror = () => reject(new Error('Erreur réseau'));
+
+        // Sending data with the request
+        xhr.send(JSON.stringify(data));
+    });
+}
 
 /**
  * Événements
@@ -209,3 +229,7 @@ elements.buttons.start.addEventListener('click', () => {
 });
 elements.buttons.next.addEventListener('click', nextText);
 elements.buttons.submit.addEventListener('click', handleSubmit);
+elements.buttons.finish.addEventListener('click', () => {
+    console.log(userResults);
+    finish(userResults);
+});

@@ -74,6 +74,8 @@ button:hover {
 
 #finish-button {
     display: none;
+    margin: 2em auto;
+    width: fit-content;
 }
 
 #quiz, #text {
