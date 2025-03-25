@@ -72,8 +72,6 @@ const generateFontSizeCombinations = () => {
     
     // Mélanger les combinaisons
     shuffleArray(fontSizeCombinations);
-    
-    console.log("Combinaisons générées:", fontSizeCombinations);
 };
 
 /**
